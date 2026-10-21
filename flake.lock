@@ -17,21 +17,19 @@
         "type": "github"
       }
     },
-    "espidf": {
-      "inputs": {
-        "nixpkgs": "nixpkgs"
-      },
+    "espressif-eim": {
+      "flake": false,
       "locked": {
-        "lastModified": 1790779005,
-        "narHash": "sha256-9k/9GHnFjkkiViqW3olmBlyJGcWbYohFSaVKv+Vvxbs=",
-        "owner": "hnaderi",
-        "repo": "espidf-nix",
-        "rev": "79f70365daf428432a27f940d4d511a7de50a084",
+        "lastModified": 1792164503,
+        "narHash": "sha256-fwcnEoo0Q5a+bM8ZVHybd3ZvaV+R6No4jYYL+d9n1pk=",
+        "owner": "espressif",
+        "repo": "homebrew-eim",
+        "rev": "880834cd966694d134206ce929350ab39d88a35c",
         "type": "github"
       },
       "original": {
-        "owner": "hnaderi",
-        "repo": "espidf-nix",
+        "owner": "espressif",
+        "repo": "homebrew-eim",
         "type": "github"
       }
     },
@@ -149,22 +147,6 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1789921291,
-        "narHash": "sha256-Ft/BRnIqw1MywFoXydKobjjWmDFgDdYtSpJliE8+yUw=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "44a91898084f46797b5fac650c7e8c9ac38c43d4",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_2": {
-      "locked": {
         "lastModified": 1792506237,
         "narHash": "sha256-Q/8KLB6jNfpaUN1HAedE/u/Et9feE/zYSsutBLKrCFk=",
         "owner": "NixOS",
@@ -181,14 +163,14 @@
     },
     "root": {
       "inputs": {
-        "espidf": "espidf",
+        "espressif-eim": "espressif-eim",
         "helix-master": "helix-master",
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs"
       }
     },
     "rust-overlay": {
