@@ -17,6 +17,24 @@
         "type": "github"
       }
     },
+    "espidf": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1790779005,
+        "narHash": "sha256-9k/9GHnFjkkiViqW3olmBlyJGcWbYohFSaVKv+Vvxbs=",
+        "owner": "hnaderi",
+        "repo": "espidf-nix",
+        "rev": "79f70365daf428432a27f940d4d511a7de50a084",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hnaderi",
+        "repo": "espidf-nix",
+        "type": "github"
+      }
+    },
     "helix-master": {
       "inputs": {
         "nixpkgs": [
@@ -46,11 +64,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1791484883,
-        "narHash": "sha256-iKxFHJrg7Sltwhq3ssCZYQ4CFEDVvReVVuVuO9dj3sE=",
+        "lastModified": 1792495086,
+        "narHash": "sha256-TyoYH983Nsc++1scw0SoOEKshPSJWJDxK7tTmuZ974M=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "dfadbe5162d5e86bc0808badec8f346f81b4b3f0",
+        "rev": "ec80131710bffcdf3b8498cf41f3a0579833b023",
         "type": "github"
       },
       "original": {
@@ -62,11 +80,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1791502120,
-        "narHash": "sha256-tQfAKEh/00EyS6e7SBhIC12OwwcA7t8BHgOc10wMozU=",
+        "lastModified": 1792572659,
+        "narHash": "sha256-2ekK7/d8QrQTFWgVQKb0yXxWTZ2IgHtIiyHLFcHr2KM=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "0adb3d7928747c234db2db19d22895796638e24b",
+        "rev": "9f4d69d754e13307a61ef7789be28e3552d92213",
         "type": "github"
       },
       "original": {
@@ -78,11 +96,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1791504077,
-        "narHash": "sha256-/GPa8VSAajI08NbwpzGNn5mM6EbWvPBX2Id9uMdHDr4=",
+        "lastModified": 1792573792,
+        "narHash": "sha256-JRUZP26Cp0864CzEebuw1cuboh48bKcbUxl4Owqzp7M=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "0e5d13846a33398b203a347362b5934fc92ee762",
+        "rev": "e75c45ac14e32d55a34599a332e05dddb3c5ecda",
         "type": "github"
       },
       "original": {
@@ -98,11 +116,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1786845137,
-        "narHash": "sha256-oQFip+v0luP8NIxJzmiW4Wu8bILsbFWom5l0zonl8hQ=",
+        "lastModified": 1792366139,
+        "narHash": "sha256-jto4pdsl0bgErQ5vaMc3gOyj//PILLRJuqX3I7fUk6s=",
         "owner": "LnL7",
         "repo": "nix-darwin",
-        "rev": "4cff07de74b50e64bdd68cd4e722ab5b6b35ee48",
+        "rev": "f0ec2b3fae4df92ea7788359aef9e07bb88d720f",
         "type": "github"
       },
       "original": {
@@ -131,11 +149,27 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1791366222,
-        "narHash": "sha256-o0N4g6uSOIppU7CGToNvGlMf5vC+B6O6ukFHKY/TKOY=",
+        "lastModified": 1789921291,
+        "narHash": "sha256-Ft/BRnIqw1MywFoXydKobjjWmDFgDdYtSpJliE8+yUw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "39ad350a0602fa0a58a544344e3e9187526ea45c",
+        "rev": "44a91898084f46797b5fac650c7e8c9ac38c43d4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1792506237,
+        "narHash": "sha256-Q/8KLB6jNfpaUN1HAedE/u/Et9feE/zYSsutBLKrCFk=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "5adc50831c259f87faeb09ddf930d43597197473",
         "type": "github"
       },
       "original": {
@@ -147,13 +181,14 @@
     },
     "root": {
       "inputs": {
+        "espidf": "espidf",
         "helix-master": "helix-master",
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs_2"
       }
     },
     "rust-overlay": {
